@@ -10,14 +10,13 @@ YourmdRx offers a robust set of features aimed at streamlining the prescription 
 
 ### Core Features
 
-User Authentication and Authorization: Secure login and registration using JWT.
-
+* User Authentication and Authorization: Secure login and registration using JWT.
 * Patient Data Management: Create, read, update, and delete (CRUD) operations for patient records.
 * Prescription Management: Full lifecycle management of prescriptions including creation, updates, and deletions.
 * Medication Management: Comprehensive medication database with drug interaction checks.
-
-## Unique Features
-
+* Drug Repository Integration: Integration with the RxNorm API to provide comprehensive drug information and search capabilities.
+* Prescription Transmission: Secure and reliable transmission of prescriptions to pharmacies.
+Unique Features
 * AI-Powered Medication Recommendations: Leverages AI to provide personalized medication suggestions based on patient history.
 * Blockchain Security: Ensures prescription authenticity and security through blockchain technology.
 * Real-Time Analytics: Provides insights and analytics on prescribing patterns and patient adherence.
@@ -36,8 +35,10 @@ User Authentication and Authorization: Secure login and registration using JWT.
 * Express.js: A minimal and flexible Node.js web application framework.
 * MongoDB: A NoSQL database for storing patient and prescription data.
 * JWT (JSON Web Tokens): For secure user authentication.
+* RxNorm API: For integrating comprehensive drug information and search capabilities.
 
 ## Other Technologies
 
 * HL7 FHIR: Standard for exchanging healthcare information electronically.
 * AWS: Hosting infrastructure.
+
