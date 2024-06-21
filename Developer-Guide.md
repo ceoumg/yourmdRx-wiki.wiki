@@ -6,41 +6,55 @@ This guide provides technical details for developers contributing to YourmdRx.
 
 The project is structured as follows:
 
-yourmdRx/
-├── backend/
-│   ├── models/
-│   │   ├── User.js
-│   │   ├── Patient.js
-│   │   ├── Prescription.js
-│   │   ├── Medication.js
-│   ├── routes/
-│   │   ├── auth.js
-│   │   ├── patients.js
-│   │   ├── prescriptions.js
-│   │   ├── recommendations.js
-│   ├── middleware/
-│   │   ├── authMiddleware.js
-│   ├── .env
-│   ├── package.json
-│   ├── server.js
-├── frontend/
-│   ├── public/
-│   │   ├── index.html
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── Home.js
-│   │   │   ├── Login.js
-│   │   │   ├── Register.js
-│   │   │   ├── Dashboard.js
-│   │   │   ├── Patients.js
-│   │   │   ├── Prescriptions.js
-│   │   │   ├── CreatePatient.js
-│   │   ├── index.js
-│   │   ├── App.js
-│   ├── package.json
-├── README.md
-├── .gitignore
-├── LICENSE
+## Project Structure
+
+The project is structured as follows:
+
+## Frontend:
+
+### React.js Components:
+* Home
+* Login
+* Register
+* Dashboard
+* Patients
+* Prescriptions
+* CreatePatient
+* CreatePrescription
+* API Calls: These components interact with the backend via API calls.
+
+## Backend:
+
+### Node.js and Express.js:
+**Routes:**
+* auth
+* patients
+* prescriptions
+* recommendations
+* drugs
+* Middleware: Authentication middleware to secure routes.
+
+## Database:
+
+* MongoDB: Storing user, patient, and prescription data.
+
+**Integration with RxNorm:**
+
+* Drug Information Retrieval: API calls to RxNorm for drug data.
+
+**Prescription Transmission:**
+
+* External API: Transmitting prescriptions to pharmacies.
+
+**Environment Variables Configuration (.env):**
+
+* Contains sensitive information like database URI, JWT secret, and API tokens.
+
+**Deployment on AWS:**
+
+* EC2: Hosting the backend server.
+* S3: Hosting the frontend application.
+* DocumentDB: MongoDB-compatible database.
 
 ***
 
