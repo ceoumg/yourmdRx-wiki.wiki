@@ -334,3 +334,19 @@ Description: Delete a prescription by ID.
 
 * Integrate video call functionality for telehealth consultations.
 * API endpoints for managing video sessions.
+
+## Recommendations
+
+### Get Medication Recommendations for a Patient
+
+- **URL**: `/api/recommendations/:patientId`
+- **Method**: `GET`
+- **Headers**: `x-auth-token: jwt-token`
+- **Description**: Get medication recommendations based on patient history and check for drug interactions.
+
+**Response**:
+
+`[`
+  `"Metformin",`
+  `"Insulin"`
+`]`
