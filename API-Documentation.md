@@ -350,3 +350,49 @@ Description: Delete a prescription by ID.
   `"Metformin",`
   `"Insulin"`
 `]`
+
+## Blockchain
+
+### Create Prescription on Blockchain
+
+- **URL**: `/api/blockchain/prescriptions`
+- **Method**: `POST`
+- **Description**: Create a new prescription on the blockchain.
+
+**Request Body**:
+
+{
+  "patient": "0x1234567890abcdef1234567890abcdef12345678",
+  "medication": "Ibuprofen",
+  "dosage": "200mg",
+  "frequency": "Twice a day",
+  "startDate": "1622505600",
+  "endDate": "1623110400"
+}
+
+### Response:
+
+`{`
+  `"msg": "Prescription created on blockchain"`
+`}`
+
+## Get Prescription from Blockchain
+
+* URL: /api/blockchain/prescriptions/:id
+* Method: GET
+* Description: Get a prescription from the blockchain by ID.
+
+### Response:
+
+`{`
+  `"id": "1",`
+  `"patient": "0x1234567890abcdef1234567890abcdef12345678",`
+  `"medication": "Ibuprofen",`
+  `"dosage": "200mg",`
+  `"frequency": "Twice a day",`
+  `"startDate": "1622505600",`
+  `"endDate": "1623110400"`
+`}`
+
+
+
