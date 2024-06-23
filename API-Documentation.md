@@ -344,7 +344,7 @@ Description: Delete a prescription by ID.
 - **Headers**: `x-auth-token: jwt-token`
 - **Description**: Get medication recommendations based on patient history and check for drug interactions.
 
-**Response**:
+### **Response**:
 
 `[`
   `"Metformin",`
