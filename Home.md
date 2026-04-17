@@ -37,7 +37,7 @@ This wiki documents the architecture, product, and clinical policies of the plat
 <h3>For clinicians</h3>
 <ul>
 <li>[[Provider Workflow]] — how to write an Rx in YourmdRx</li>
-<li>[[ez-eRx Quick Refill]] — one-click refills for established patients</li>
+<li>[[Quick Refill]] — one-click refills for established patients</li>
 <li>[[Pharmacy Secure Messaging]] — communicating with pharmacy staff</li>
 <li>[[Order Status Tracking]] — interpreting order lifecycle states</li>
 <li>[[Prescribing Policy]] — what we prescribe, what we never prescribe</li>
