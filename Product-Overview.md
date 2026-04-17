@@ -50,7 +50,7 @@ Therapy portal | Mental health patients access therapy-specific workflows | No R
 <h3>Pharmacy-agnostic</h3>
 <p>We do not marry any single pharmacy partner. We route every Rx to the pharmacy that delivers the best outcome — legal to fulfill, in-stock, lowest landed cost — using a configurable routing table. When a pharmacy's pricing changes or a new partner offers better terms, we update the routing table. The clinical workflow never changes.</p>
 <h3>Provider-optimized</h3>
-<p>Providers write prescriptions dozens of times a day. The UI is optimized for speed: autocomplete dropdowns with preset titration steps, one-click refills for established patients (ez-eRx), saved favorites for frequently-used products, and intelligent defaults so the provider types as little as possible.</p>
+<p>Providers write prescriptions dozens of times a day. The UI is optimized for speed: autocomplete dropdowns with preset titration steps, one-click Quick Refill for established patients, saved favorites for frequently-used products, and intelligent defaults so the provider types as little as possible.</p>
 <h3>Patient-transparent</h3>
 <p>Patients see every order status event in their portal. They know when the pharmacy accepted the Rx, when compounding begins, when it ships, and when it's delivered. They have a messaging thread with their provider for each order.</p>
 <h3>Compliance-embedded</h3>
@@ -108,13 +108,13 @@ Therapy portal | Mental health patients access therapy-specific workflows | No R
 <h2>Roadmap at a glance</h2>
 <h3>Now (Q2 2026) — Pre-launch</h3>
 <ul>
-<li>Complete Hallandale and Valiant pharmacy partner integrations</li>
+<li>Complete initial pharmacy partner integrations</li>
 <li>Launch with DTC and consult Rxs flowing through YourmdRx</li>
 <li>First live Rx shipped is the milestone fundraise catalyst</li>
 </ul>
 <h3>Next (Q3-Q4 2026) — Post-launch hardening</h3>
 <ul>
-<li>ez-eRx quick-refill workflow</li>
+<li>Quick Refill workflow</li>
 <li>Pharmacy secure messaging</li>
 <li>Pharmacy invoice reconciliation automation</li>
 <li>Admin reporting dashboard replacing pharmacy-native reports</li>
