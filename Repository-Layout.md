@@ -17,7 +17,7 @@ ceoumg/yourmd.online | Commercial marketing site at www.yourmd.online, AskUnited
 <hr>
 <h2>Commit conventions</h2>
 <p>We use Conventional Commits:</p>
-<pre><code>feat: add ez-eRx quick refill button to patient chart
+<pre><code>feat: add Quick Refill button to patient chart
 fix: correct semaglutide concentration to 2.5 mg/mL
 docs: update routing engine documentation
 refactor: extract shipping consolidator into own class
