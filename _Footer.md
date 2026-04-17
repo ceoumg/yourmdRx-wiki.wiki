@@ -11,8 +11,8 @@
 <li><strong>YourMD.online</strong> — the commercial AI tools site at <code>www.yourmd.online</code></li>
 </ol>
 <p>Both run on engineering infrastructure designed, built, and operated by our team.</p>
-[Watch the AskUnitedMedicalAI overview](https://youtube.com/shorts/psLZ7T-7M6o?si=XyAraHf6CZooKbBq)
-<hr>
+&lt;!-- Overview video --&gt;
+<h2><a href="https://youtube.com/shorts/psLZ7T-7M6o?si=XyAraHf6CZooKbBq">Watch the AskUnitedMedicalAI overview</a></h2>
 <h2>YourMD Telehealth — the clinical platform</h2>
 <p>YourMD Telehealth at <code>telehealth.yourmd.online</code> is our flagship EHR and prescribing platform. It houses:</p>
 <ul>
@@ -49,7 +49,7 @@
 <hr>
 <h2>Founder and leadership</h2>
 <p><strong>Teja V. Surapaneni, MD, MS, ABIM</strong> — Founder, CEO, and chief architect.</p>
-<p>Dr. Surapaneni is an American Board of Internal Medicine certified physician with extensive experience in hospital medicine and telehealth. He has served over 10,000 telehealth patients across multiple states and continues to practice as a hospitalist through Sound Physicians while leading YourMD.online LLC.</p>
+<p>Dr. Surapaneni is an American Board of Internal Medicine certified physician with extensive experience in hospital medicine and telehealth. He has served over 10,000 telehealth patients across multiple states and continues to practice clinically while leading YourMD.online LLC.</p>
 <p>He is licensed in Nevada, Washington, Oregon, and Wisconsin, holds NPI <code>1275875130</code> as an individual provider, and is the sole owner of both United Medical Group, PLLC (the clinical entity) and YourMD.online, LLC (the technology entity).</p>
 <p>Dr. Surapaneni leads the YourmdRx e-prescribing project directly, along with the broader YourMD Telehealth engineering and product direction.</p>
 <p><a href="https://www.linkedin.com/in/tejavsurapaneni">LinkedIn</a></p>
@@ -62,6 +62,7 @@ YourMD.online, LLC | Technology parent company. Owns platform IP, operates www.y
 United Medical Group, PLLC | Clinical entity. Employs physicians, holds state medical licenses, issues prescriptions.
 
 
+<p>For existing patients, please use the patient portal messaging — it is the fastest and most secure channel. General business inquiries go through <code>admin@yourmd.online</code>.</p>
 <hr>
 <h2>License</h2>
 <p>YourmdRx and all proprietary YourMD Telehealth software are closed-source and proprietary. All rights reserved by YourMD.online LLC. The source code is not distributed, not licensed for reuse, and not available for audit outside the scope of a formal engagement with YourMD.online LLC.</p>
@@ -85,9 +86,8 @@ Our company operates two distinct product surfaces:
 
 Both run on engineering infrastructure designed, built, and operated by our team.
 
-<!-- Overview video: insert updated link here when ready -->
-<!-- Example format: [Watch our overview video](https://youtube.com/...) -->
-
+<!-- Overview video -->
+[[Watch the AskUnitedMedicalAI overview](https://youtube.com/shorts/psLZ7T-7M6o?si=XyAraHf6CZooKbBq)](https://youtube.com/shorts/psLZ7T-7M6o?si=XyAraHf6CZooKbBq)
 ---
 
 ## YourMD Telehealth — the clinical platform
@@ -148,7 +148,7 @@ See [[Repository Layout]] for the repo structure that reflects this split.
 
 **Teja V. Surapaneni, MD, MS, ABIM** — Founder, CEO, and chief architect.
 
-Dr. Surapaneni is an American Board of Internal Medicine certified physician with extensive experience in hospital medicine and telehealth. He has served over 10,000 telehealth patients across multiple states and continues to practice as a hospitalist through Sound Physicians while leading YourMD.online LLC.
+Dr. Surapaneni is an American Board of Internal Medicine certified physician with extensive experience in hospital medicine and telehealth. He has served over 10,000 telehealth patients across multiple states and continues to practice clinically while leading YourMD.online LLC.
 
 He is licensed in Nevada, Washington, Oregon, and Wisconsin, holds NPI `1275875130` as an individual provider, and is the sole owner of both United Medical Group, PLLC (the clinical entity) and YourMD.online, LLC (the technology entity).
 
@@ -174,11 +174,13 @@ Both entities are 100% owned by Dr. Surapaneni. BAAs exist between the entities 
 | Purpose | Contact |
 |---|---|
 | Partnership, licensing, press | `admin@yourmd.online` |
-| Physician contact | `teja.surapaneni@theunitedmedicalgroup.com` |
-| Patient support | Through patient portal messaging |
+| Engineering and platform inquiries | `admin@yourmd.online` |
+| Clinical and physician inquiries | `clinical@yourmd.online` |
+| Patient support | Through the patient portal at `telehealth.yourmd.online` |
 | Security disclosures | `security@yourmd.online` |
-| Clinical office | 9205 W. Russell Rd, Bldg 3, Ste 240, Las Vegas, NV 89148 |
-| Clinical phone | (702) 430-7801 |
+| Mailing address | YourMD.online LLC, Las Vegas, NV |
+
+For existing patients, please use the patient portal messaging — it is the fastest and most secure channel. General business inquiries go through `admin@yourmd.online`.
 
 ---
 
