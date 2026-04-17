@@ -179,7 +179,7 @@ Allergies, conditions, medications, and labs are modeled as separate value class
 final class PharmacyRef
 {
     public function __construct(
-        public readonly string $pharmacyId,        // 'valiant', 'hallandale', etc.
+        public readonly string $pharmacyId,        // e.g. 'partner_a', 'partner_b'
         public readonly string $displayName,
         public readonly string $adapterClass,      // FQCN of adapter
     ) {}
