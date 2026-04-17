@@ -1,234 +1,98 @@
-# Wiki Contributing Guide
-
-`STABLE` · _Last updated: April 17, 2026_
-
----
-
-## Who can edit this wiki
-
-Write access to the `yourmdRx` repo is controlled through the GitHub organization. Current wiki maintainers:
-
-- Primary: Dr. Teja Surapaneni (CEO)
-- Clinical contributors: YourMD clinical leadership
-- Engineering contributors: contracted engineering agents
-
-Write access requires HIPAA training completion and BAA sign-off. Request access through the CTO.
-
----
-
-## What belongs in the wiki
-
-**Yes:**
-- Architecture decisions and their reasoning
-- API contracts and data model documentation
-- Operational runbooks and incident response procedures
-- Clinical workflows and policies
-- Onboarding documentation for new contributors
-- Roadmap documents and long-term proposals
-
-**No:**
-- Patient data, PHI, or any production identifiers
-- Pharmacy pricing data in detail (keep pricing in the `yourmd_rx_routes` table, not in markdown)
-- API keys, secrets, or credentials (use Azure Key Vault)
-- Specific dollar amounts from in-negotiation partner deals (keep confidential until final)
-- Snapshots of third-party UIs that would expose licensed content
-
-If you are unsure whether something belongs, ask before committing.
-
----
-
-## Page conventions
-
-### Status tag at the top
-
-Every page opens with a status tag and last-updated line:
-
-```markdown
-# Page Title
-
-`STATUS` · _Last updated: MMM DD, YYYY_
-
----
-```
-
-Statuses:
-
-- `STABLE` — current behavior, reviewed within 30 days
-- `DRAFT` — work in progress, expected to change
-- `DEPRECATED` — kept for historical reference, replaced by another page
-- `PROPOSAL` — future state, not yet implemented
-
-### Section structure
-
-Most pages follow this structure:
-
-1. Purpose — one paragraph: what this page is for, who should read it
-2. Overview or summary — the essential information
-3. Detailed sections — the meat
-4. See also — links to related pages
-
-Deep-dive pages can use more sections. Short reference pages can skip to the essential information.
-
-### Code blocks
-
-Use fenced code blocks with a language identifier:
-
-```php
-final class Example {
-    public function __construct(
-        public readonly string $name,
-    ) {}
-}
-```
-
-Supported languages we use: `php`, `sql`, `bash`, `json`, `yaml`, `html`, `css`, `javascript`, `typescript`.
-
-PHP code should be real, runnable, and follow PSR-12. SQL should be valid MySQL 8 syntax. Examples that cannot compile or run are confusing — fix them or remove them.
-
-### Tables
-
-Use markdown tables for structured comparisons. Keep them narrow enough to read on a 13" laptop screen. Long tables should break into sections.
-
-### Links
-
-Internal links use wiki syntax: `[[Page Title]]` — resolved to the page URL. External links use standard markdown: `[text](url)`.
-
-When linking to code, link to a specific line in the repo if possible. When linking to a pull request or issue, link by number. Never link to ephemeral URLs like Slack messages or chat histories.
-
-### Images
-
-Screenshots and diagrams are valuable but keep files under 500KB. Use PNG for UI screenshots, SVG for diagrams where possible. Name files descriptively (`doctor-portal-prescribe-page.png` not `Screenshot 2026-04-17.png`).
-
-Images go in an `/wiki/images/` folder. Reference them with relative paths.
-
----
-
-## Style
-
-### Write for the next person, not yourself
-
-Assume the reader is:
-
-- Technically competent but new to our codebase
-- Looking for a specific answer, not a history lesson
-- Reading on a second monitor while building something
-
-Structure the page so they can find what they need in 30 seconds.
-
-### Lead with the answer
-
-Start each page and each section with the answer, not the backstory. Details and reasoning follow.
-
-Bad:
-> "In 2025 we considered several options for pharmacy integration, including SureScripts, direct API, and a third-party middleware. After evaluating, we chose..."
-
-Better:
-> "YourmdRx uses the adapter pattern: one PHP class per pharmacy API, all implementing a shared interface. This is why..."
-
-### Use short paragraphs
-
-A wall of prose is harder to scan than several short paragraphs. Three to five sentences per paragraph. Break up ideas.
-
-### Be specific
-
-"We handle errors gracefully" is useless. "On timeout, the adapter retries up to 3 times with exponential backoff. On repeated failure, the order goes to the manual review queue and the on-call is paged" is useful.
-
-### Don't be cute
-
-Keep the tone professional. Internal wikis age — jokes that were funny in 2026 will be confusing in 2028.
-
-### Avoid "simply" and "just"
-
-"Simply configure the adapter" and "just add a row to the table" both imply the task is trivial. If it were trivial, it wouldn't need documenting. Describe what to do without editorializing about its difficulty.
-
-### Use American English spelling
-
-`color` not `colour`, `behavior` not `behaviour`, `organization` not `organisation`. Consistent with the codebase.
-
-### Numbers and units
-
-- Dollar amounts: `$1,234.56` — with commas, with decimal for cents even when zero if precision matters
-- Percentages: `45.6%` — one decimal place unless more precision is meaningful
-- Times: ISO-8601 for timestamps, human-readable for durations ("15 minutes" not "PT15M")
-- Dates: `April 17, 2026` in prose, `2026-04-17` in code and tables
-- Measurements: metric for clinical (kg, cm, mL), imperial for consumer-facing (lbs, inches) — be explicit about units always
-
----
-
-## Pull request process
-
-Wiki changes go through the same PR process as code:
-
-1. Create a branch: `wiki/update-routing-engine-v2`
-2. Make your edits
-3. Open a PR against `main`
-4. Request review from at least one maintainer
-5. Address feedback
-6. Merge after approval
-
-For tiny fixes (typos, broken links), maintainers can commit directly to `main`. For any substantive change to a `STABLE` page, use a PR.
-
-### What to include in a PR description
-
-- What changed
-- Why it changed
-- Who should know (tag relevant people)
-- Whether the change is backwards-compatible with existing processes
-
----
-
-## Changelog per page
-
-Pages with significant history maintain a changelog section at the bottom:
-
-```markdown
-## Changelog
-
-- **2026-04-17** — Initial version (Teja)
-- **2026-05-02** — Added section on shipping consolidation (Teja)
-- **2026-06-15** — Updated for addition of third pharmacy adapter (Teja)
-```
-
-Small edits don't need changelog entries. Major revisions do.
-
----
-
-## Archiving
-
-When a page becomes deprecated:
-
-1. Update status tag to `DEPRECATED`
-2. Add a note at the top linking to the replacement page
-3. Do not delete the page — deletion loses history
-
-Example:
-
-```markdown
-# Old Page Title
-
-`DEPRECATED` · _Last updated: 2026-06-15_
-
-**This page has been replaced by [[New Page Title]]. Content kept for historical reference.**
-
----
-```
-
----
-
-## Meta
-
-This wiki is maintained in the `yourmdRx` GitHub repo under `/wiki/`. The structure is standard GitHub Wiki:
-
-- `Home.md` — landing page
-- `Page-Name-With-Hyphens.md` — individual pages
-- `_Sidebar.md` — optional sidebar navigation
-- `_Footer.md` — optional footer across all pages
-
-Changes to the wiki are published automatically when merged to `main`.
-
----
-
-## See also
-
-- [[Home]]
-- [[Repository Layout]]
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>YourmdRx Wiki</h1>
+<blockquote>
+<p><strong>Internal engineering and clinical documentation for the YourMD Telehealth prescribing platform.</strong>
+Access is restricted to the United Medical Group engineering team, clinical leadership, and authorized contributors. Do not share externally.</p>
+</blockquote>
+<hr>
+<h2>What is YourmdRx?</h2>
+<p>YourmdRx is the e-prescribing engine embedded inside the YourMD Telehealth EHR. It handles the full lifecycle of a prescription — from the moment a physician selects a treatment on the doctor portal, through pharmacy routing, order submission, compounding, shipment, and delivery tracking — all with compliance, audit, and patient-safety gates built in.</p>
+<p>The system is <strong>pharmacy-agnostic by design</strong>. Each pharmacy partner is a swappable adapter behind a unified internal interface. Adding a new pharmacy is a one-adapter change, not a core rewrite. Whether the pharmacy is a 503A compounder, a 503B outsourcing facility, a commercial fulfillment pharmacy, or a specialty pharmacy, the same core workflow applies.</p>
+<p>YourmdRx is currently used by United Medical Group physicians to serve:</p>
+<ol>
+<li><strong>DTC treatment subscriptions</strong> — patients order compounded or commercial medications through <code>telehealth.yourmd.online</code></li>
+<li><strong>Telehealth consults</strong> — providers conduct virtual visits and prescribe as part of the standard consult workflow on the same platform</li>
+</ol>
+<p>Future roadmap: exposing YourmdRx as an API layer for independent primary care practices who need a modern prescribing and pharmacy-routing stack without building one themselves.</p>
+<hr>
+<h2>Navigation</h2>
+<h3>For engineers</h3>
+<ul>
+<li>[[Architecture Overview]] — how the system fits together</li>
+<li>[[Tech Stack]] — PHP 8.2, MySQL 8, Azure App Service</li>
+<li>[[Repository Layout]] — directory structure and module boundaries</li>
+<li>[[Database Schema]] — table design and migrations</li>
+<li>[[Canonical Rx Object]] — the internal data model every adapter translates from</li>
+<li>[[Pharmacy Adapter Pattern]] — how to add a new pharmacy integration</li>
+<li>[[Routing Engine]] — state, availability, cost, and consolidation logic</li>
+<li>[[Webhook Ingress]] — security, signature validation, and event dispatch</li>
+<li>[[Circuit Breakers]] — failure isolation per pharmacy</li>
+<li>[[Idempotency]] — safe retries without duplicate orders</li>
+<li>[[Audit and Event Log]] — HMAC-chained tamper-evident logging</li>
+<li>[[Local Development Setup]] — run YourmdRx on your machine</li>
+<li>[[Testing Strategy]] — unit, integration, contract, and end-to-end</li>
+<li>[[Deployment]] — Azure App Service, CI/CD, blue-green strategy</li>
+</ul>
+<h3>For clinicians</h3>
+<ul>
+<li>[[Provider Workflow]] — how to write an Rx in YourmdRx</li>
+<li>[[ez-eRx Quick Refill]] — one-click refills for established patients</li>
+<li>[[Pharmacy Secure Messaging]] — communicating with pharmacy staff</li>
+<li>[[Order Status Tracking]] — interpreting order lifecycle states</li>
+<li>[[Prescribing Policy]] — what we prescribe, what we never prescribe</li>
+<li>[[EPCS and Controlled Substances]] — our hard-policy stance</li>
+<li>[[State Licensing Rules]] — how the system enforces prescriber and pharmacy state licenses</li>
+<li>[[Manual Review Queue]] — when and why Rxs land here</li>
+</ul>
+<h3>For product and business</h3>
+<ul>
+<li>[[Product Overview]] — what YourmdRx does for our business</li>
+<li>[[DTC Platform Integration]] — how intake flows into YourmdRx</li>
+<li>[[Consult Platform Integration]] — how telehealth visits flow into YourmdRx</li>
+<li>[[Future API for External Practices]] — the primary-care-practice roadmap</li>
+<li>[[Pharmacy Partnership Model]] — multi-pharmacy strategy</li>
+<li>[[Pricing and Routing Strategy]] — blended margin and smart routing</li>
+<li>[[Compliance and Audit Posture]] — regulatory and payor requirements</li>
+</ul>
+<h3>For operations</h3>
+<ul>
+<li>[[Admin UI Guide]] — updating pricing, adding pharmacies, managing users</li>
+<li>[[Pharmacy Onboarding Checklist]] — from first contact to live Rx</li>
+<li>[[Incident Response]] — what to do when something breaks</li>
+<li>[[Monitoring and Alerts]] — what gets logged, what gets paged</li>
+<li>[[Runbooks]] — common operational procedures</li>
+</ul>
+<hr>
+<h2>Repository map</h2>
+<p>The YourMD engineering org maintains two private repositories. Both are in the <code>ceoumg</code> GitHub organization and require SSO + 2FA.</p>
+
+Repository | Scope | URL
+-- | -- | --
+yourmdRx | Full YourMD Telehealth EHR including YourmdRx e-prescribing, patient portal, therapy portal, doctor portal, admin tooling, intake system | github.com/ceoumg/yourmdRx (private)
+yourmd.online | Commercial marketing site www.yourmd.online, AskUnitedMedical AI tools, public-facing content | github.com/ceoumg/yourmd.online (private)
+
+
+<p>Access requests go through the CTO (currently Dr. Surapaneni). Contributors must complete HIPAA training and sign the BAA addendum before being added to the <code>yourmdRx</code> repo since it contains PHI-adjacent schemas and logic.</p>
+<hr>
+<h2>Who maintains this wiki</h2>
+<p>Primary maintainer: <strong>Dr. Teja Surapaneni</strong> (CEO, CTO)
+Contributors: Engineering agents, clinical leadership, contracted developers</p>
+<p><strong>Style guide:</strong> short paragraphs, minimal formatting, code-first where appropriate, screenshots OK but keep image files under 500KB. Every page has a "Last updated" line at the bottom and a changelog for significant revisions.</p>
+<p><strong>Page status conventions</strong> at the top of each page:</p>
+<ul>
+<li><code>STABLE</code> — current behavior, reviewed within 30 days</li>
+<li><code>DRAFT</code> — in-progress, subject to change</li>
+<li><code>DEPRECATED</code> — kept for historical reference, no longer current</li>
+<li><code>PROPOSAL</code> — future work, not yet implemented</li>
+</ul>
+<hr>
+<h2>Recent updates</h2>
+<ul>
+<li><strong>April 17, 2026</strong> — Initial wiki created during the pre-launch build phase</li>
+<li><strong>April 17, 2026</strong> — Added multi-pharmacy architecture docs, EPCS compliance stance, routing engine design</li>
+</ul>
+<hr>
+<p><em>Last updated: April 17, 2026</em></p></body></html><!--EndFragment-->
+</body>
+</html>
