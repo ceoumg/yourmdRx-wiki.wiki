@@ -43,7 +43,7 @@
 </ul>
 <p>From the patient chart, click "Write Rx" → the same prescribing form opens. The system prompts you to acknowledge "No new encounter — continuing established care" before the send.</p>
 <hr>
-<h2>ez-eRx — the one-click refill</h2>
+<h2>Quick Refill — the one-click refill</h2>
 <p>For subscription patients on a stable regimen, refilling their prescription should take one click.</p>
 <p>On the patient chart, the most recent Rx has a "Refill" button. Clicking it:</p>
 <ol>
@@ -53,7 +53,7 @@
 <li>Sends with one click</li>
 </ol>
 <p>The system still runs full validation — state licensing, contraindications, product availability. You cannot accidentally refill to a state where the pharmacy can't ship. But you don't re-type the sig every month.</p>
-<p>See [[ez-eRx Quick Refill]] for the full workflow spec.</p>
+<p>See [[Quick Refill]] for the full workflow spec.</p>
 <hr>
 <h2>What the preview screen shows</h2>
 <pre><code>┌──────────────────────────────────────────────────────────────┐
@@ -148,7 +148,7 @@ Fix: Always glance at the "State" line on the preview. The system blocks wrong-s
 <p><strong>Mistake: Overriding the directions without updating the quantity.</strong>
 Fix: If you change "inject 0.10 mL" to "inject 0.20 mL," the patient will use twice as much per injection and run out in 15 days instead of 30. Adjust quantity and supply days accordingly.</p>
 <p><strong>Mistake: Writing a refill before confirming the patient is still at the same address.</strong>
-Fix: ez-eRx uses the patient's current address, but for any patient who has moved recently, check the address is correct before sending.</p>
+Fix: Quick Refill uses the patient's current address, but for any patient who has moved recently, check the address is correct before sending.</p>
 <p><strong>Mistake: Sending a cold-chain product without a cold-chain shipping flag.</strong>
 Fix: The system auto-selects cold-chain for products flagged as requiring it. If you override shipping method, confirm the product tolerates the method you selected. When in doubt, cold-chain is the safer default for injectables.</p>
 <hr>
@@ -165,7 +165,7 @@ Fix: The system auto-selects cold-chain for products flagged as requiring it. If
 <hr>
 <h2>See also</h2>
 <ul>
-<li>[[ez-eRx Quick Refill]]</li>
+<li>[[Quick Refill]]</li>
 <li>[[Order Status Tracking]]</li>
 <li>[[Pharmacy Secure Messaging]]</li>
 <li>[[Prescribing Policy]]</li>
