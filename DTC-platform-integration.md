@@ -160,7 +160,7 @@ yourmd_rx_line_items | YourmdRx | Line items per order
 <ul>
 <li>[[Consult Platform Integration]]</li>
 <li>[[Provider Workflow]]</li>
-<li>[[ez-eRx Quick Refill]]</li>
+<li>[[Quick Refill]]</li>
 <li>[[Manual Review Queue]]</li>
 <li>[[Routing Engine]]</li>
 </ul></body></html><!--EndFragment-->
