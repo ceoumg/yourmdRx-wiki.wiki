@@ -11,8 +11,8 @@
 <li><strong>YourMD.online</strong> — the commercial AI tools site at <code>www.yourmd.online</code></li>
 </ol>
 <p>Both run on engineering infrastructure designed, built, and operated by our team.</p>
-&lt;!-- Overview video: insert updated link here when ready --&gt;
-&lt;!-- Example format: [Watch our overview video](https://youtube.com/...) --&gt;
+&lt;!-- Don't Wait, Just AskUnitedMedical AI --&gt;
+&lt;!-- [AskUnitedMedical AI promo](https://youtube.com/shorts/t8dygZJ9zg0?si=gLcoocyv4qd1BgpZ) --&gt;
 <hr>
 <h2>YourMD Telehealth — the clinical platform</h2>
 <p>YourMD Telehealth at <code>telehealth.yourmd.online</code> is our flagship EHR and prescribing platform. It houses:</p>
