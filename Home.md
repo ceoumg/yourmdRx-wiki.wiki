@@ -8,7 +8,7 @@
 
 Write access to the `yourmdRx` repo is controlled through the GitHub organization. Current wiki maintainers:
 
-- Primary: Dr. Teja Surapaneni (CEO/CTO)
+- Primary: Dr. Teja Surapaneni (CEO)
 - Clinical contributors: YourMD clinical leadership
 - Engineering contributors: contracted engineering agents
 
