@@ -2,8 +2,8 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>YourmdRx Wiki</h1>
 <blockquote>
-<p><strong>Internal engineering and clinical documentation for the YourMD Telehealth prescribing platform.</strong>
-Access is restricted to the United Medical Group engineering team, clinical leadership, and authorized contributors. Do not share externally.</p>
+<p><strong>Public overview of YourmdRx — the e-prescribing engine inside YourMD Telehealth.</strong>
+This wiki documents the architecture, product, and clinical policies of the platform. Source code remains proprietary; for access inquiries, partnership discussions, or a formal engagement, contact <code>admin@yourmd.online</code>.</p>
 </blockquote>
 <hr>
 <h2>What is YourmdRx?</h2>
@@ -65,25 +65,24 @@ Access is restricted to the United Medical Group engineering team, clinical lead
 </ul>
 <hr>
 <h2>Repository map</h2>
-<p>The YourMD engineering org maintains two private repositories. Both are in the <code>ceoumg</code> GitHub organization and require SSO + 2FA.</p>
+<p>The YourMD engineering org maintains two private code repositories under the <code>ceoumg</code> GitHub organization:</p>
 
-Repository | Scope | URL
--- | -- | --
-yourmdRx | Full YourMD Telehealth EHR including YourmdRx e-prescribing, patient portal, therapy portal, doctor portal, admin tooling, intake system | github.com/ceoumg/yourmdRx (private)
-yourmd.online | Commercial marketing site www.yourmd.online, AskUnitedMedical AI tools, public-facing content | github.com/ceoumg/yourmd.online (private)
+Repository | Scope
+-- | --
+yourmdRx | The YourMD Telehealth EHR, including the YourmdRx e-prescribing engine, doctor portal, patient portal, therapy portal, admin tooling, and DTC intake system. Proprietary, closed-source.
+yourmd.online | The commercial site www.yourmd.online and the AI tools catalog including AskUnitedMedical AI. Proprietary, closed-source.
 
 
-<p>Access requests go through the CTO (currently Dr. Surapaneni). Contributors must complete HIPAA training and sign the BAA addendum before being added to the <code>yourmdRx</code> repo since it contains PHI-adjacent schemas and logic.</p>
+<p>This wiki is the public-facing documentation for the YourmdRx platform. Engineering engagements, partnership discussions, and code access inquiries go through <code>admin@yourmd.online</code>.</p>
 <hr>
 <h2>Who maintains this wiki</h2>
-<p>Primary maintainer: <strong>Dr. Teja Surapaneni</strong> (CEO, CTO)
-Contributors: Engineering agents, clinical leadership, contracted developers</p>
-<p><strong>Style guide:</strong> short paragraphs, minimal formatting, code-first where appropriate, screenshots OK but keep image files under 500KB. Every page has a "Last updated" line at the bottom and a changelog for significant revisions.</p>
+<p>Primary maintainer: <strong>Dr. Teja V. Surapaneni, MD, MS, ABIM</strong> — Founder, CEO, and CTO of YourMD.online LLC.
+Contributors: YourMD engineering and clinical leadership.</p>
 <p><strong>Page status conventions</strong> at the top of each page:</p>
 <ul>
-<li><code>STABLE</code> — current behavior, reviewed within 30 days</li>
-<li><code>DRAFT</code> — in-progress, subject to change</li>
-<li><code>DEPRECATED</code> — kept for historical reference, no longer current</li>
+<li><code>STABLE</code> — current, reviewed recently</li>
+<li><code>DRAFT</code> — in progress, subject to change</li>
+<li><code>DEPRECATED</code> — historical reference only</li>
 <li><code>PROPOSAL</code> — future work, not yet implemented</li>
 </ul>
 <hr>
